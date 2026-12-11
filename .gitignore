@@ -1,0 +1,22 @@
+# KiCad local/project state
+*.kicad_prl
+
+# KiCad backup files
+*.bak
+*.lck
+
+# Temporary / backup files
+*~
+.DS_Store
+Thumbs.db
+
+# Arduino build artifacts
+build/
+*.elf
+*.hex
+*.bin
+*.map
+
+# Editor / OS files
+.vscode/
+.idea/
